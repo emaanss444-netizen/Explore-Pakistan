@@ -1,0 +1,471 @@
+/* =========================================
+   EXPLORE PAKISTAN - SHARED STYLESHEET
+   Merged Design: Umaiza & Alishbah (DS03)
+   ========================================= */
+
+:root {
+  --navy: #0B1D26;
+  --navy-light: #132C38;
+  --cream: #FDF8F2;
+  --white: #FFFFFF;
+  --lime: #D9F93B;
+  --emerald: #16805C;
+  --turquoise: #1EC2C2;
+  --sunny: #F8C652;
+  --orange: #F37247;
+  --text-dark: #102027;
+  --text-muted: #4A5A64;
+  --border-light: #E2DDD5;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--cream);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* --- Consistent Top Header & Navigation --- */
+header {
+  background-color: var(--navy);
+  color: var(--white);
+  padding: 1rem 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  color: var(--white);
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.logo-badge {
+  width: 28px;
+  height: 28px;
+  background-color: var(--lime);
+  border-radius: 50%;
+  display: inline-block;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 0.4rem 0.7rem;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+}
+
+nav a:hover {
+  background-color: var(--navy-light);
+  color: var(--lime);
+}
+
+nav a.active {
+  background-color: var(--lime);
+  color: var(--navy);
+  font-weight: 700;
+}
+
+.btn-cta {
+  background-color: var(--orange);
+  color: var(--white);
+  text-decoration: none;
+  padding: 0.6rem 1.25rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  transition: opacity 0.2s;
+}
+
+.btn-cta:hover {
+  opacity: 0.9;
+}
+
+/* --- Buttons --- */
+.btn-lime {
+  display: inline-block;
+  background-color: var(--lime);
+  color: var(--navy);
+  padding: 0.75rem 1.6rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 700;
+  margin-top: 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-lime:hover {
+  opacity: 0.9;
+}
+
+.btn-dark {
+  display: inline-block;
+  background-color: var(--navy);
+  color: var(--white);
+  padding: 0.65rem 1.3rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.btn-dark:hover {
+  background-color: var(--emerald);
+}
+
+/* --- Page Banners & Containers --- */
+.page-banner {
+  background-color: var(--navy-light);
+  color: var(--white);
+  padding: 3.5rem 5%;
+  border-bottom: 5px solid var(--lime);
+}
+
+.section-label {
+  color: var(--lime);
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.section-label.dark {
+  color: var(--emerald);
+}
+
+.page-banner h1 {
+  font-size: 2.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.6rem;
+}
+
+.page-banner p {
+  max-width: 680px;
+  color: #D8E2E7;
+}
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 3rem 5%;
+}
+
+/* --- Hero Section (Homepage) --- */
+.hero {
+  background: linear-gradient(rgba(11, 29, 38, 0.72), rgba(11, 29, 38, 0.78)),
+              url('https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+  color: var(--white);
+  padding: 5.5rem 5%;
+  border-radius: 18px;
+  margin: 2rem 5%;
+}
+
+.hero h1 {
+  font-size: 3.2rem;
+  line-height: 1.1;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  max-width: 560px;
+  color: #EAEAEA;
+}
+
+/* --- Grid & Cards --- */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.75rem;
+  margin-top: 1.5rem;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.card {
+  background-color: var(--white);
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-body {
+  padding: 1.4rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.25rem 0.7rem;
+  border-radius: 50px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+  width: fit-content;
+}
+
+.tag-emerald { background: var(--emerald); color: var(--white); }
+.tag-turquoise { background: var(--turquoise); color: var(--navy); }
+.tag-sunny { background: var(--sunny); color: var(--navy); }
+.tag-orange { background: var(--orange); color: var(--white); }
+
+.card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: var(--navy);
+}
+
+.card p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+.card ul {
+  margin: 0.5rem 0 1.2rem 1.2rem;
+  color: var(--text-dark);
+  font-size: 0.92rem;
+}
+
+.card ul li {
+  margin-bottom: 0.35rem;
+}
+
+/* --- Color-Coded Highlights Strip (Umaiza's Design Decision) --- */
+.color-band {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.band-box {
+  padding: 1.6rem;
+  border-radius: 14px;
+  color: var(--white);
+}
+
+.band-emerald { background-color: var(--emerald); }
+.band-turquoise { background-color: var(--turquoise); color: var(--navy); }
+.band-sunny { background-color: var(--sunny); color: var(--navy); }
+.band-navy { background-color: var(--navy); }
+
+/* --- Horizontal Hotel Cards (Alishbah's Wireframe 4) --- */
+.hotel-row {
+  background-color: var(--white);
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.hotel-row img {
+  width: 240px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.hotel-info {
+  flex: 1;
+  min-width: 240px;
+}
+
+.price-badge {
+  background-color: var(--navy);
+  color: var(--lime);
+  padding: 0.6rem 1.1rem;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 1rem;
+  text-align: center;
+}
+
+/* --- Tables (Route Map & Food) --- */
+.table-wrap {
+  overflow-x: auto;
+  margin-top: 1.25rem;
+  background: var(--white);
+  border-radius: 12px;
+  border: 1px solid var(--border-light);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th {
+  background-color: var(--navy);
+  color: var(--white);
+  padding: 0.95rem 1.1rem;
+  font-size: 0.92rem;
+}
+
+td {
+  padding: 0.9rem 1.1rem;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 0.94rem;
+}
+
+tr:nth-child(even) {
+  background-color: #FAF6EF;
+}
+
+/* --- HTML-Only Accordion (<details>) for Travel Guide --- */
+details {
+  background-color: var(--white);
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.9rem;
+}
+
+summary {
+  font-weight: 700;
+  color: var(--navy);
+  cursor: pointer;
+  font-size: 1.05rem;
+}
+
+details p {
+  margin-top: 0.7rem;
+  color: var(--text-muted);
+}
+
+/* --- Forms (Contact Us) --- */
+.form-box {
+  background: var(--white);
+  padding: 2rem;
+  border-radius: 14px;
+  border: 1px solid var(--border-light);
+}
+
+.form-group {
+  margin-bottom: 1.1rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+  color: var(--navy);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #C8C2B8;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+/* --- Consistent Footer Across All 7 Pages --- */
+footer {
+  background-color: var(--navy);
+  color: #D8E2E7;
+  padding: 3.5rem 5% 2rem;
+  margin-top: 4rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 2rem;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+footer h4 {
+  color: var(--lime);
+  margin-bottom: 0.9rem;
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+footer ul {
+  list-style: none;
+}
+
+footer ul li {
+  margin-bottom: 0.5rem;
+}
+
+footer a {
+  color: #D8E2E7;
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+
+footer a:hover {
+  color: var(--lime);
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid var(--navy-light);
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  font-size: 0.85rem;
+  color: #9FB0B9;
+}
